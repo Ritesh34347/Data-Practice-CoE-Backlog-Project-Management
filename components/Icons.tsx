@@ -1,0 +1,46 @@
+import React from 'react';
+import { 
+  Layout, 
+  List, 
+  Kanban, 
+  Calendar, 
+  BarChart2, 
+  Settings, 
+  Plus, 
+  Search, 
+  Filter, 
+  MoreHorizontal, 
+  ChevronRight, 
+  ChevronDown, 
+  CheckCircle2, 
+  Circle, 
+  AlertCircle, 
+  Clock, 
+  Flag,
+  User,
+  X,
+  Zap
+} from 'lucide-react';
+
+export const Icons = {
+  Layout, 
+  List, 
+  Kanban, 
+  Calendar, 
+  BarChart2, 
+  Settings, 
+  Plus, 
+  Search, 
+  Filter, 
+  MoreHorizontal, 
+  ChevronRight, 
+  ChevronDown, 
+  CheckCircle2, 
+  Circle, 
+  AlertCircle, 
+  Clock, 
+  Flag,
+  User,
+  X,
+  Zap
+};
